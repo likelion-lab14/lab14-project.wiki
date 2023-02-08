@@ -13,28 +13,28 @@
         </td>
         <td style="min-width: 200px;">
             <a href="https://github.com/seoohyeon">
-              <img src="https://user-images.githubusercontent.com/82636319/217439048-c840be12-9d33-4497-9d41-bbd7c9477bc0.PNG" width="200">
+              <img src="https://user-images.githubusercontent.com/82636319/217443325-ba93ac85-86e0-49b7-93f9-1c2c8dfc9146.PNG" width="200">
               <br />
               <b>Seohyeon</b>
             </a>
         </td>
         <td style="min-width: 200px;">
             <a href="https://github.com/DahamWeon">
-              <img src="https://user-images.githubusercontent.com/82636319/217439255-3dcc67c0-1083-4f1e-a4f1-278b636676bb.PNG" width="200">
+              <img src="https://user-images.githubusercontent.com/82636319/217443387-8539628e-23c9-4930-8cd5-68563e7b162e.PNG" width="200">
               <br />
               <b>Daham</b>
             </a> 
         </td>
         <td style="min-width: 200px;">
             <a href="https://github.com/YmChoi-Repo">
-              <img src="https://user-images.githubusercontent.com/82636319/217439719-55dccc8e-5596-4176-9465-36ef24e5058b.PNG" width="200">
+              <img src="https://user-images.githubusercontent.com/82636319/217443435-ee708f29-af03-44d6-8936-ad0d6a2cb1ff.PNG" width="200">
               <br />
               <b>Youngmin</b>
             </a> 
         </td>
         <td style="min-width: 200px;">
             <a href="https://github.com/choinamechoi">
-              <img src="https://user-images.githubusercontent.com/82636319/217439833-ea3f9643-b28b-4b27-ad75-231d3b8956d4.PNG" width="200">
+              <img src="https://user-images.githubusercontent.com/82636319/217443527-7dbfa98f-a219-4416-9c32-0b559f1e4181.PNG" width="200">              
               <br />
               <b>Youngbeom</b>
             </a> 
