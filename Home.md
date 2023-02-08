@@ -58,8 +58,16 @@
         </td>
     </tr>
 </table>
-</br>
-
-<p align="center">
-메인 테스트
-</p>                
+<table>
+    <tr align="center">
+        <td>
+            <br />
+            <p align="center">👨‍👨‍👧‍👧 PREVIEW 👨‍👨‍👧‍👧</p>
+        </td>
+    </tr>
+    <tr align="center">
+      <td>
+        <img src="https://user-images.githubusercontent.com/82636319/217441191-1dc56f65-526a-4b2d-b4a2-5c92924dde25.PNG">
+      </td>
+    </tr>
+</table>            
