@@ -7,7 +7,7 @@
   <details>
       <summary>☕ 데일리 스크럼</summary>
       <ul>
-        <li><a href="http://"></a></li>
+        <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-01%EC%9B%94-29%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D"></a></li>
         <li><a href="http://"></a></li>
         <li><a href="http://"></a></li>
       </ul>
