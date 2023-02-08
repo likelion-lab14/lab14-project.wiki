@@ -32,7 +32,7 @@
 
 <h1>  📚 Gound Rule </h1>
   <ul>
-    <li><a href="http://">git commit 규칙</a></li>
+    <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/git-commit-%EA%B7%9C%EC%B9%99">git commit 규칙</a></li>
     <li><a href="http://">coding convention</a></li>
     <li><a href="http://">commit convention</a></li>
     <li><a href="http://">CSS and styled component convention</a></li>
