@@ -13,7 +13,4 @@ LAB14 Vanilla Project의 오신것을 환영합니다!
 
 팀 그라운드 룰, 데일리 스크럼 과정들의 기록들을 남기는 공간입니다.
 
-DevLab1 프로젝트의 구성원
-[오승택(5wintaek)](https://github.com/5wintaek)	[구아영(guahyoung)](https://github.com/guahyoung)	[김보미(bomi5375)](https://github.com/bomi5375)	[이로운(rowooncoding)](https://github.com/rowooncoding)	[배상우(bsw98)](https://github.com/bsw98)	[이승언(Eonii2)](https://github.com/Eonii2)
-오승택	구아영	김보미	이로운	배상우	이승언
-프로젝트 시안
+DevLab14 프로젝트의 구성원
