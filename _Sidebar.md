@@ -7,9 +7,15 @@
   <details>
       <summary>☕ 데일리 스크럼</summary>
       <ul>
-        <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-01%EC%9B%94-29%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D"></a></li>
-        <li><a href="http://"></a></li>
-        <li><a href="http://"></a></li>
+        <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-01%EC%9B%94-29%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 01월 29일</a></li>
+        <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-01%EC%9B%94-30%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 01월 30일</a></li>
+        <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-01%EC%9B%94-31%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 01월 31일</a></li>
+        <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-02%EC%9B%94-01%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 02월 01일</a></li>
+        <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-02%EC%9B%94-02%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 02월 02일</a></li>
+        <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-02%EC%9B%94-03%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 02월 03일</a></li>
+        <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-02%EC%9B%94-04%EC%9D%BC-~-05%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 02월 04 ~ 05일</a></li>
+        <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-02%EC%9B%94-06%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 02월 06일</a></li>
+        <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-02%EC%9B%94-07%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 02월 07일</a></li>
       </ul>
   </details>
   <details>
