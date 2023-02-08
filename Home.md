@@ -1,4 +1,4 @@
-## 👨‍👨‍👧‍👧 팀 경부선(LAB14 Vanila_PRJ)
+## 👨‍👨‍👧‍👧 팀 경부선(LAB14 Vanila_PRJ) 👨‍👨‍👧‍👧
 <p align="center">
 <img width=600px src="https://user-images.githubusercontent.com/82636319/217436903-4848f19b-1076-4908-9a99-83e8d06a712e.png">
 </p>
