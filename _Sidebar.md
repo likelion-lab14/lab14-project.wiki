@@ -42,5 +42,5 @@
   <ul>
     <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/git-commit-%EA%B7%9C%EC%B9%99">git commit 규칙</a></li>
     <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">code convention</a></li>
-    <li><a href="http://">CSS and styled component convention</a></li>
+    <!--<li><a href="http://">CSS and styled component convention</a></li>--!>
   </ul>
