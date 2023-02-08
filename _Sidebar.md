@@ -1,5 +1,8 @@
 <h1>👋 Home</h1>
 <h1>🎥 Product Backlog</h1>
+<ul>
+<li><a href="https://github.com/likelion-lab14/lab14-project/projects?query=is%3Aopen">백로그</a></li>
+</ul>
 <h1>📅 Progress</h1>
   <details>
       <summary>☕ 데일리 스크럼</summary>
