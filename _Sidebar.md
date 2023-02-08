@@ -18,6 +18,7 @@
         <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-02%EC%9B%94-07%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 02월 07일</a></li>
       </ul>
   </details>
+<!--
   <details>
     <summary>🥤 주간 스프린트 회의</summary>
     <ul>
@@ -34,6 +35,7 @@
     <li><a href="http://"></a></li>
   </ul>
 </details>
+--!>
 
 
 <h1>  📚 Gound Rule </h1>
