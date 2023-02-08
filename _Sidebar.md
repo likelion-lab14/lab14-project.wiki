@@ -13,7 +13,7 @@
         <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-02%EC%9B%94-01%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 02월 01일</a></li>
         <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-02%EC%9B%94-02%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 02월 02일</a></li>
         <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-02%EC%9B%94-03%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 02월 03일</a></li>
-        <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-02%EC%9B%94-04%EC%9D%BC-~-05%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 02월 04 ~ 05일</a></li>
+        <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-02%EC%9B%94-04%EC%9D%BC-~-05%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 02월 04일 ~ 05일</a></li>
         <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-02%EC%9B%94-06%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 02월 06일</a></li>
         <li><a href="https://github.com/likelion-lab14/lab14-project/wiki/23%EB%85%84-02%EC%9B%94-07%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">23년 02월 07일</a></li>
       </ul>
