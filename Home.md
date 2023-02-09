@@ -2,7 +2,6 @@
 <p align="center">
 <img width=600px src="https://user-images.githubusercontent.com/82636319/217436903-4848f19b-1076-4908-9a99-83e8d06a712e.png">  
 <p align="center">🍎 [통합 관리 페이지](https://www.notion.so/3b559ba8f0f340b18a13e2bb02e6bb09) 🍎</p>   
-[네이버 바로가기](http://www.naver.com/)
 [🍎통합 관리 페이지🍎] (https://www.notion.so/3b559ba8f0f340b18a13e2bb02e6bb09)
 </p>
 <table align="center">
